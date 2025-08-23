@@ -6,6 +6,14 @@ function reluD(x) {
   return x > 0 ? 1 : 0;
 }
 
+// function relu(x) {
+//     return 1 / (1 + Math.exp(-x));
+// }
+// function reluD(x) {
+//     let s = relu(x);
+//     return s * (1 - s);
+// }
+
 let w1 = Math.random();
 let w2 = Math.random();
 let b1 = Math.random();
@@ -29,7 +37,7 @@ for (let a = 1; a <= 99; a++) {
 }
 
 const lr = 0.1;
-const epochs = 5000;
+const epochs = 1000;
 
 for (let i = 0; i < epochs; i++) {
   let totalError = 0;
